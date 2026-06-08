@@ -14,6 +14,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerStats
   maxHp: 3
   moveSpeed: 5
-  dashDistance: 9
-  dashCooldown: 1
-  dashInvincibleTime: 2
+  dashDistance: 5
+  dashCooldown: 0
+  dashDuration: 0.4
+  tauntMinRadius: 1.5
+  tauntMaxRadius: 20
+  tauntViewAngle: 60
+  tauntCheckInterval: 0.1
+  targetEnergy: 100
+  energyPerSecond: 10
+  multiEnemyBonus: 0.5
+  equippedTaunts:
+  - {fileID: 11400000, guid: a50762297ab200048a43b8260b315c5c, type: 2}
+  - {fileID: 11400000, guid: f5cb2aa6f3e4f6e4d871d93593d8be0b, type: 2}
+  - {fileID: 11400000, guid: a550785be063d9c4b97ee7ac297ef959, type: 2}
+  - {fileID: 11400000, guid: deb5bc59314bffe4bab1c2531f64d454, type: 2}
