@@ -24,4 +24,14 @@ public abstract class BaseFSM : MonoBehaviour
 		currentState = newState;
 		currentState?.Enter();
 	}
+
+	public void LookAt(Vector3 target)
+	{
+		Vector3 direction = (target - transform.position).normalized;
+		direction.y = 0;
+		if(direction != Vector3.zero)
+		{
+			transform.rotation = Quaternion.LookRotation(direction);
+		}
+	}
 }
